@@ -7,4 +7,4 @@ A Rock, Paper, Scissors game where you play against the computer, built with HTM
 - Shows whether you win, lose or draw
 
 ## How to run
-Download the project and open `index.html` in a browser.
+Download the project and open `index(1).html` in a browser.
